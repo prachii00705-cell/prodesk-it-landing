@@ -18,6 +18,14 @@
 Add your Netlify/Vercel link here.
 
 ## Screenshot
-![Prodesk IT Landing Page](assets/Screenshot 2026-06-21 114730.png)
-![Prodesk IT Landing Page](assets/Screenshot 2026-06-21 114803.png)
-![Prodesk IT Landing Page](assets/Screenshot 2026-06-21 114950.png)
+### Desktop View
+![Desktop View](assets/desktop.png)
+
+### Mobile View
+![Mobile View](assets/mobile.png)
+
+### Lighthouse Report
+![Lighthouse Report](assets/lighthouse.png)
+
+### Dark Mode
+![Dark Mode](assets/darkmode.png)
