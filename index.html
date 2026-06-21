@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="description" content="Prodesk IT provides web development, SEO and digital marketing services.">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prodesk IT</title>
+
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">Prodesk IT</div>
+
+        <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li>
+            <button id="theme-btn">🌙</button>
+        </li>
+        </ul>
+
+        <div class="hamburger">
+        <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+        <h1>We Build Digital Experiences</h1>
+        <p>
+            Empowering businesses with modern websites,
+            digital marketing, and innovative technology solutions.
+        </p>
+
+        <a href="#contact" class="btn">Get Started</a>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="about" id="about">
+        <h2>About Us</h2>
+
+        <p>
+        Prodesk IT helps businesses establish a strong digital presence
+        through cutting-edge web development and digital marketing services.
+        </p>
+    </section>
+
+    <!-- Services -->
+    <section class="services" id="services">
+        <h2>Our Services</h2>
+
+        <div class="service-container">
+
+        <div class="card">
+            <i class="fas fa-code"></i>
+            <h3>Web Development</h3>
+            <p>
+            Responsive and modern websites tailored to your business.
+            </p>
+        </div>
+
+        <div class="card">
+            <i class="fas fa-chart-line"></i>
+            <h3>SEO</h3>
+            <p>
+            Improve your search engine rankings and online visibility.
+            </p>
+        </div>
+
+        <div class="card">
+            <i class="fas fa-bullhorn"></i>
+            <h3>Digital Marketing</h3>
+            <p>
+            Grow your business with strategic online marketing campaigns.
+            </p>
+        </div>
+
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+        <h2>Contact Us</h2>
+
+        <form id="contact-form">
+
+        <label for="name">Name</label> 
+        <input type="text" id="name" placeholder="Your Name" autocomplete="name" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="Your Email" autocomplete="email" required>
+
+        <label for="message">Message</label>  
+        <textarea rows="5"
+            id="message"
+            placeholder="Your Message"
+            autocomplete="off"
+            required></textarea>
+
+        <button type="submit" class="btn">
+            Send Message
+        </button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Prodesk IT. All Rights Reserved.</p>
+
+        <div class="socials">
+        <a href="#" aria-label="Facebook">
+            <i class="fab fa-facebook"></i>
+        </a>
+        <a href="#" aria-label="Instagram">                                         
+            <i class="fab fa-instagram"></i>
+        </a>
+        <a href="#" aria-label="LinkedIn">
+            <i class="fab fa-linkedin"></i>
+        </a>
+        <a href="#" aria-label="Twitter">
+            <i class="fab fa-twitter"></i>
+        </a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+   </main>
+</body>
+</html>
